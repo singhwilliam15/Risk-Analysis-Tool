@@ -2,9 +2,9 @@
   "python": "3.11.18",
   "pandas": "3.0.6",
   "numpy": "2.4.6",
-  "built": "2026-12-02T11:04:47",
-  "prices_as_of": "2026-12-02T00:00:00",
+  "built": "2026-12-03T15:13:08",
+  "prices_as_of": "2026-12-03T00:00:00",
   "entries": 168,
-  "sha256": "3f8d8c06aceab51a78279eb7995009efcb69947becee2a422cf1e9e48a9306b8",
-  "bytes": 12969520
+  "sha256": "1d860e0b90ab830eb02f1e01b6ff0939bae59e5c099311390f2bad55c3457c41",
+  "bytes": 12968517
 }
